@@ -8,9 +8,9 @@ redirect_from:
 ---
 
 ## <i class="fas fa-user section-icon" aria-hidden="true"></i> About
-I am a PhD student at the University of New South Wales (UNSW). I conduct my research at the [Victor Chang Cardiac Research Institute](https://www.victorchang.org.au/).
+I am a PhD student at the University of New South Wales (UNSW). I conduct my doctoral research in **computational biology** at the [Victor Chang Cardiac Research Institute](https://www.victorchang.org.au/).
 
-My research focuses on **AI for virtual cells**. I develop models to predict how cells respond to changes in their environment. I also train foundation models on microbial community data to study how the microbiome relates to human health.
+My broader research interests lie in **AI for biology**. I am particularly interested in virtual cell models that predict how cells respond to environmental changes and in foundation models that help us understand the role of the microbiome in human health.
 
 My long-term goal is to develop digital twins that combine genomic, molecular, microbiome and clinical data to model how a person’s health changes over time.
 
