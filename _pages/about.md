@@ -10,7 +10,9 @@ redirect_from:
 ## <i class="fas fa-user section-icon" aria-hidden="true"></i> About
 My research focuses on **AI for virtual cells**. I model cell states with the long-term goal of building a world model that can predict how cells respond to changing conditions. I also train foundation models for microbial communities to study how the microbiome relates to human health.
 
-I am a PhD researcher at the University of New South Wales (UNSW). UNSW fully funds my doctoral research, which I carry out at the [Victor Chang Cardiac Research Institute](https://www.victorchang.org.au/). As a research intern at [Shanghai AI Laboratory](https://www.shlab.org.cn/), I work with [A/Prof. Siqi Sun](https://beamlab.ai/) in the [BEAM Lab](https://beamlab.ai/). I am also a long-term visiting researcher at Westlake University's [CAIRI Lab](https://www.westlake.edu.cn/), led by [Prof. Stan Z. Li](https://scholar.google.com/citations?user=Y-nyLGIAAAAJ&hl=zh-CN) (IEEE Fellow).
+I am a PhD researcher at the University of New South Wales (UNSW). UNSW fully funds my doctoral research, which I carry out at the [Victor Chang Cardiac Research Institute](https://www.victorchang.org.au/).
+
+From June to September 2026, I was a research intern at [Shanghai AI Laboratory](https://www.shlab.org.cn/) and Fudan University, where I worked with [A/Prof. Siqi Sun](https://beamlab.ai/) in the [BEAM Lab](https://beamlab.ai/). I was also a visiting researcher at Westlake University's [CAIRI Lab](https://www.westlake.edu.cn/), led by [Prof. Stan Z. Li](https://scholar.google.com/citations?user=Y-nyLGIAAAAJ&hl=zh-CN) (IEEE Fellow).
 
 My broader goal is to build digital twins of human health that bring genomic, molecular, and microbiome data together with clinical information.
 
@@ -54,7 +56,7 @@ My broader goal is to build digital twins of human health that bring genomic, mo
 
 ## <i class="fas fa-briefcase section-icon" aria-hidden="true"></i> Professional Experience
 <ul class="timeline-list">
-  <li><time>2026.06 – Present</time><span><strong>Research Intern</strong> <span class="employment-badge employment-badge--intern">Internship</span>, Shanghai AI Laboratory and Fudan University</span></li>
+  <li><time>2026.06 – 2026.09</time><span><strong>Research Intern</strong> <span class="employment-badge employment-badge--intern">Internship</span>, Shanghai AI Laboratory and Fudan University</span></li>
   <li><time>2025.05 – 2026.04</time><span><strong>Researcher</strong> <span class="employment-badge employment-badge--full-time">Full-time</span>, UNSW Microbiome Research Center</span></li>
   <li><time>2024.01 – 2025.05</time><span><strong>Research Assistant</strong> <span class="employment-badge employment-badge--full-time">Full-time</span>, CAIRI and EMBLab, Westlake University</span></li>
   <li><time>2022.12 – 2023.08</time><span><strong>Research Intern</strong> <span class="employment-badge employment-badge--intern">Internship</span>, AI for Healthcare Group, Chinese University of Hong Kong</span></li>
