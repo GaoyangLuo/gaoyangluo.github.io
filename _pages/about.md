@@ -8,13 +8,11 @@ redirect_from:
 ---
 
 ## <i class="fas fa-user section-icon" aria-hidden="true"></i> About
-My research focuses on **AI for virtual cells**. I model cell states with the long-term goal of building a world model that can predict how cells respond to changing conditions. I also train foundation models for microbial communities to study how the microbiome relates to human health.
+I am a PhD student at the University of New South Wales (UNSW). I conduct my research at the [Victor Chang Cardiac Research Institute](https://www.victorchang.org.au/).
 
-I am a PhD researcher at the University of New South Wales (UNSW). UNSW fully funds my doctoral research, which I carry out at the [Victor Chang Cardiac Research Institute](https://www.victorchang.org.au/).
+My research focuses on **AI for virtual cells**. I develop models to predict how cells respond to changes in their environment. I also train foundation models on microbial community data to study how the microbiome relates to human health.
 
-From June to September 2026, I was a research intern at [Shanghai AI Laboratory](https://www.shlab.org.cn/) and Fudan University, where I worked with [A/Prof. Siqi Sun](https://beamlab.ai/) in the [BEAM Lab](https://beamlab.ai/). I was also a visiting researcher at Westlake University's [CAIRI Lab](https://www.westlake.edu.cn/), led by [Prof. Stan Z. Li](https://scholar.google.com/citations?user=Y-nyLGIAAAAJ&hl=zh-CN) (IEEE Fellow).
-
-My broader goal is to build digital twins of human health that bring genomic, molecular, and microbiome data together with clinical information.
+My long-term goal is to develop digital twins that combine genomic, molecular, microbiome and clinical data to model how a person’s health changes over time.
 
 <p class="contact-links"><i class="fas fa-address-card" aria-hidden="true"></i>
   <a href="{{ base_path }}/contact/">Email</a>
@@ -44,13 +42,10 @@ My broader goal is to build digital twins of human health that bring genomic, mo
 ## <i class="fas fa-bullhorn section-icon" aria-hidden="true"></i> News
 <div class="news-feed">
   <ul>
-    <li><time class="news-date" datetime="2026-09">2026.09</time><span><span class="news-celebration" aria-label="celebration">🎉🎉🎉</span> Our Rider work is now published in <strong>Nature Communications</strong>: <em>Deep learning coupled with scalable domain-specific structural validation expands RNA virus discovery from metatranscriptomes</em> <span class="news-tag news-tag--nature"><span class="news-tag__pulse" aria-hidden="true"></span>Nature Portfolio</span>.</span></li>
-    <li><time class="news-date" datetime="2026-08">2026.08</time><span><span class="news-celebration" aria-label="celebration">🎉🎉🎉</span> Our work on deep-learning-based RNA virus discovery, <em>Deep learning coupled with scalable domain-specific structural validation expands RNA virus discovery from metatranscriptomes</em>, was accepted by <strong>Nature Communications</strong> <span class="news-tag news-tag--nature"><span class="news-tag__pulse" aria-hidden="true"></span>Nature Portfolio</span>.</span></li>
-    <li><time class="news-date" datetime="2026-06">2026.06</time><span><span class="news-symbol" aria-hidden="true">🎓</span> Started research internships at <strong>Shanghai AI Laboratory</strong> and <strong>Fudan University</strong>.</span></li>
-    <li><time class="news-date" datetime="2025-05">2025.05</time><span><span class="news-symbol" aria-hidden="true">✈️</span> Moved to Sydney and joined the <strong>University of New South Wales (UNSW)</strong>.</span></li>
-    <li><time class="news-date" datetime="2024-04">2024.04</time><span><span class="news-celebration" aria-label="celebration">🎉🎉</span> Our article, <em>Determining Antimicrobial Resistance in the Plastisphere: Lower Risks of Nonbiodegradable vs Higher Risks of Biodegradable Microplastics</em>, was accepted by <strong>Environmental Science &amp; Technology</strong> <span class="news-tag news-tag--acs">ACS journal</span>.</span></li>
-    <li><time class="news-date" datetime="2024-01">2024.01</time><span><span class="news-symbol" aria-hidden="true">🔬</span> Joined the Department of Artificial Intelligence, School of Engineering, <strong>Westlake University</strong>.</span></li>
-    <li><time class="news-date" datetime="2023-08">2023.08</time><span><span class="news-celebration" aria-label="celebration">🎉🎉</span> Our review, <em>Determining the Contribution of Micro/Nanoplastics to Antimicrobial Resistance: Challenges and Perspectives</em>, was accepted by <strong>Environmental Science &amp; Technology</strong> <span class="news-tag news-tag--acs">ACS journal</span>.</span></li>
+    <li><time class="news-date" datetime="2026-09-16">2026.09</time><span><strong>Nature Communications</strong> published our <a href="https://www.nature.com/articles/s41467-026-77183-y">Rider study on RNA virus discovery</a>.</span></li>
+    <li><time class="news-date" datetime="2025-06">2025.06</time><span>I started my PhD at the <strong>University of New South Wales (UNSW)</strong>.</span></li>
+    <li><time class="news-date" datetime="2025-04-02">2025.04</time><span><strong>Environmental Science &amp; Technology</strong> accepted our <a href="https://doi.org/10.1021/acs.est.5c00246">study of antimicrobial resistance on biodegradable and nonbiodegradable microplastics</a>.</span></li>
+    <li><time class="news-date" datetime="2023-07-31">2023.07</time><span><strong>Environmental Science &amp; Technology</strong> accepted our <a href="https://doi.org/10.1021/acs.est.3c01128">review of microplastics, nanoplastics and antimicrobial resistance</a>.</span></li>
   </ul>
 </div>
 
@@ -64,7 +59,7 @@ My broader goal is to build digital twins of human health that bring genomic, mo
 </ul>
 
 ## <i class="fas fa-file-lines section-icon" aria-hidden="true"></i> Selected Publications
-Selected publications, including preprints and work in preparation.
+<sup>†</sup> Equal contribution &nbsp; <sup>*</sup> Corresponding author
 
 <!-- Rider-NC -->
 <div class="featured-item">
@@ -74,8 +69,8 @@ Selected publications, including preprints and work in preparation.
   </a>
   <div class="featured-item__body">
     <h3 class="featured-item__title"><a href="https://www.nature.com/articles/s41467-026-77183-y" target="_blank">Deep learning coupled with scalable domain-specific structural validation expands RNA virus discovery from metatranscriptomes</a></h3>
-    <p class="featured-item__authors"><strong>Gaoyang Luo</strong>, Zelin Zang, Ling Yuan, Jingbo Zhou, Ao Dong, Yufei Huang, Stan Z. Li, Feng Ju*</p>
-    <p class="featured-item__venue">Nature Communications <span>First author</span> <span>2026</span> <span>JIF 18.1 (2025)</span> <span>Nature Index journal</span></p>
+    <p class="featured-item__authors"><strong>Gaoyang Luo</strong>, Zelin Zang, Ling Yuan, Jingbo Zhou, Ao Dong, Yufei Huang, Stan Z. Li, Feng Ju<sup>*</sup></p>
+    <p class="featured-item__venue">Nature Communications <span>First author</span> <span>2026</span></p>
     <p class="featured-item__summary">Rider combines deep representation learning with scalable RdRp structural validation to expand RNA virus discovery.</p>
   </div>
 </div>
@@ -88,7 +83,7 @@ Selected publications, including preprints and work in preparation.
   </a>
   <div class="featured-item__body">
     <h3 class="featured-item__title"><a href="https://www.biorxiv.org/content/10.1101/2025.11.24.690314v1" target="_blank">Expanding the RNA Virus Universe by Deep Learning Discovery</a></h3>
-    <p class="featured-item__authors"><strong>Gaoyang Luo</strong>, Zelin Zang, Ling Yuan, Jingbo Zhou, Ao Dong, Yufei Huang, Stan Z. Li, Feng Ju*</p>
+    <p class="featured-item__authors"><strong>Gaoyang Luo</strong>, Zelin Zang, Ling Yuan, Jingbo Zhou, Ao Dong, Yufei Huang, Stan Z. Li, Feng Ju<sup>*</sup></p>
     <p class="featured-item__venue">bioRxiv preprint <span>First author</span> <span>2025</span></p>
     <p class="featured-item__summary">Preprint version of the Rider framework for deep-learning-based RNA virus discovery.</p>
   </div>
@@ -102,8 +97,8 @@ Selected publications, including preprints and work in preparation.
   </a>
   <div class="featured-item__body">
     <h3 class="featured-item__title"><a href="https://pubs.acs.org/doi/full/10.1021/acs.est.5c00246" target="_blank">Determining Antimicrobial Resistance in the Plastisphere: Lower Risks of Nonbiodegradable vs Higher Risks of Biodegradable Microplastics</a></h3>
-    <p class="featured-item__authors"><strong>Gaoyang Luo</strong>, Lu Fan, Bin Liang, Jianhua Guo, Shu-Hong Gao*</p>
-    <p class="featured-item__venue">Environmental Science &amp; Technology <span>First author</span> <span>2025</span> <span>JCR Q1</span> <span>JIF 12.2 (2026)</span> <span>Nature Index journal</span> <span>Field-leading journal</span></p>
+    <p class="featured-item__authors"><strong>Gaoyang Luo</strong><sup>†</sup>, Lu Fan<sup>†</sup>, Bin Liang, Jianhua Guo, Shu-Hong Gao<sup>*</sup></p>
+    <p class="featured-item__venue">Environmental Science &amp; Technology <span>Co-first author (listed first)</span> <span>2025</span></p>
     <p class="featured-item__summary">Quantifying antimicrobial-resistance risk in the plastisphere.</p>
   </div>
 </div>
@@ -116,8 +111,8 @@ Selected publications, including preprints and work in preparation.
   </a>
   <div class="featured-item__body">
     <h3 class="featured-item__title"><a href="https://pubs.acs.org/doi/full/10.1021/acs.est.3c01128" target="_blank">Determining the Contribution of Micro/Nanoplastics to Antimicrobial Resistance: Challenges and Perspectives</a></h3>
-    <p class="featured-item__authors"><strong>Gaoyang Luo</strong>, Bin Liang, Hanlin Cui, Yuanyuan Kang, Xu Zhou, Yu Tao, Lu Lu, Lu Fan, Jianhua Guo, Aijie Wang, Shu-Hong Gao*</p>
-    <p class="featured-item__venue">Environmental Science &amp; Technology <span>First author</span> <span>2023</span> <span>JCR Q1</span> <span>JIF 12.2 (2026)</span> <span>Nature Index journal</span> <span>Field-leading journal</span></p>
+    <p class="featured-item__authors"><strong>Gaoyang Luo</strong><sup>†</sup>, Bin Liang<sup>†</sup>, Hanlin Cui, Yuanyuan Kang, Xu Zhou, Yu Tao, Lu Lu, Lu Fan, Jianhua Guo, Aijie Wang<sup>*</sup>, Shu-Hong Gao<sup>*</sup></p>
+    <p class="featured-item__venue">Environmental Science &amp; Technology <span>Co-first author (listed first)</span> <span>2023</span></p>
     <p class="featured-item__summary">A review of antimicrobial-resistance risk associated with micro- and nanoplastics.</p>
   </div>
 </div>
