@@ -8,11 +8,11 @@ redirect_from:
 ---
 
 ## <i class="fas fa-user section-icon" aria-hidden="true"></i> About
-I am a PhD student at the University of New South Wales (UNSW). I conduct my doctoral research in **computational biology** at the [Victor Chang Cardiac Research Institute](https://www.victorchang.org.au/).
+I am a PhD student at the University of New South Wales (UNSW), conducting my doctoral research at the [Victor Chang Cardiac Research Institute](https://www.victorchang.org.au/). My research spans **computational genomics** and **AI for Science**.
 
-My broader research interests lie in **AI for biology**. I am particularly interested in virtual cell models that predict how cells respond to environmental changes and in foundation models that help us understand the role of the microbiome in human health.
+I am particularly interested in biological foundation models and virtual cells, exploring how computational approaches can advance our understanding of gene regulation, cellular dynamics, and ageing.
 
-My long-term goal is to develop digital twins that combine genomic, molecular, microbiome and clinical data to model how a person’s health changes over time.
+My long-term goal is to build virtual cells that capture the fundamental mechanisms of gene regulation and predict cellular behaviour across diverse biological contexts.
 
 <p class="contact-links"><i class="fas fa-address-card" aria-hidden="true"></i>
   <a href="{{ base_path }}/contact/">Email</a>
@@ -22,20 +22,20 @@ My long-term goal is to develop digital twins that combine genomic, molecular, m
 
 <div class="interest-list">
   <article class="interest-item">
+    <h3>Regulatory Genomics and Ageing</h3>
+    <p>I study gene regulation and its role in ageing.</p>
+  </article>
+  <article class="interest-item">
     <h3>AI for Virtual Cells</h3>
-    <p>I study how molecular measurements can be used to represent a cell’s state and predict how it changes.</p>
+    <p>I explore computational approaches to modelling cellular behaviour.</p>
   </article>
   <article class="interest-item">
     <h3>Biological Foundation Models</h3>
-    <p>I train foundation models to learn patterns in microbial communities, biological sequences, and multi-omic data.</p>
+    <p>I study how foundation models can advance our understanding of biology.</p>
   </article>
   <article class="interest-item">
-    <h3>Sequence-to-Function Models</h3>
-    <p>I study how models predict biological function from sequence and which sequence features guide their predictions.</p>
-  </article>
-  <article class="interest-item">
-    <h3>AI for Molecular &amp; Viral Discovery</h3>
-    <p>I combine protein structure prediction with sequence analysis to identify RNA viruses.</p>
+    <h3>Interpretability and Trustworthiness</h3>
+    <p>I investigate the interpretability and reliability of AI models in biology.</p>
   </article>
 </div>
 
@@ -55,7 +55,7 @@ My long-term goal is to develop digital twins that combine genomic, molecular, m
 ## <i class="fas fa-briefcase section-icon" aria-hidden="true"></i> Professional Experience
 <ul class="timeline-list">
   <li><time>2026.06 – 2026.09</time><span><strong>Research Intern</strong> <span class="employment-badge employment-badge--intern">Internship</span>, Shanghai AI Laboratory and Fudan University</span></li>
-  <li><time>2025.05 – 2026.04</time><span><strong>Researcher</strong> <span class="employment-badge employment-badge--full-time">Full-time</span>, UNSW Microbiome Research Center</span></li>
+  <li><time>2025.06 – 2026.04</time><span><strong>Researcher</strong>, UNSW Microbiome Research Centre</span></li>
   <li><time>2024.01 – 2025.05</time><span><strong>Research Assistant</strong> <span class="employment-badge employment-badge--full-time">Full-time</span>, CAIRI and EMBLab, Westlake University</span></li>
   <li><time>2022.12 – 2023.08</time><span><strong>Research Intern</strong> <span class="employment-badge employment-badge--intern">Internship</span>, AI for Healthcare Group, Chinese University of Hong Kong</span></li>
   <li><time>2021.04 – 2022.04</time><span><strong>Visiting Student</strong> <span class="employment-badge employment-badge--visiting">Visiting</span>, Southern University of Science and Technology</span></li>
@@ -75,20 +75,7 @@ My long-term goal is to develop digital twins that combine genomic, molecular, m
     <p class="featured-item__authors"><strong>Gaoyang Luo</strong>, Zelin Zang, Ling Yuan, Jingbo Zhou, Ao Dong, Yufei Huang, Stan Z. Li, Feng Ju<sup>*</sup></p>
     <p class="featured-item__venue">Nature Communications <span>First author</span> <span>2026</span> <span>JIF 18.1 (2025)</span> <span>Nature Index journal</span></p>
     <p class="featured-item__summary">Rider combines deep representation learning with scalable RdRp structural validation to expand RNA virus discovery.</p>
-  </div>
-</div>
-
-<!-- Rider-bioRxiv -->
-<div class="featured-item">
-  <a class="featured-item__media" href="https://www.biorxiv.org/content/10.1101/2025.11.24.690314v1" target="_blank" aria-label="Read the RNA virus discovery preprint">
-    <img class="featured-item__image" src="https://gaoyangluo.github.io/images/artiles/rider_experiment.png" alt="RNA virus discovery workflow">
-    <span class="featured-item__overlay">Read preprint <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
-  </a>
-  <div class="featured-item__body">
-    <h3 class="featured-item__title"><a href="https://www.biorxiv.org/content/10.1101/2025.11.24.690314v1" target="_blank">Expanding the RNA Virus Universe by Deep Learning Discovery</a></h3>
-    <p class="featured-item__authors"><strong>Gaoyang Luo</strong>, Zelin Zang, Ling Yuan, Jingbo Zhou, Ao Dong, Yufei Huang, Stan Z. Li, Feng Ju<sup>*</sup></p>
-    <p class="featured-item__venue">bioRxiv preprint <span>First author</span> <span>2025</span></p>
-    <p class="featured-item__summary">Preprint version of the Rider framework for deep-learning-based RNA virus discovery.</p>
+    <p class="featured-item__summary"><a href="https://www.nature.com/articles/s41467-026-77183-y" target="_blank" rel="noopener noreferrer">Paper</a> · <a href="https://www.biorxiv.org/content/10.1101/2025.11.24.690314v1" target="_blank" rel="noopener noreferrer">Preprint</a> · <a href="https://github.com/emblab-westlake/Rider" target="_blank" rel="noopener noreferrer">Code</a> · <a href="https://doi.org/10.5281/zenodo.19247869" target="_blank" rel="noopener noreferrer">Data</a></p>
   </div>
 </div>
 
