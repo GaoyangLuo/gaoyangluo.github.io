@@ -10,9 +10,9 @@ redirect_from:
 ## <i class="fas fa-user section-icon" aria-hidden="true"></i> About
 I am a PhD student at the University of New South Wales (UNSW), conducting my doctoral research at the [Victor Chang Cardiac Research Institute](https://www.victorchang.org.au/). My research spans **computational genomics** and **AI for Science**.
 
-I am particularly interested in biological foundation models and virtual cells, exploring how computational approaches can advance our understanding of gene regulation, cellular dynamics, and ageing.
+I am particularly interested in how gene regulation shapes cellular identity and how cells change as we age.
 
-My long-term goal is to build virtual cells that capture the fundamental mechanisms of gene regulation and predict cellular behaviour across diverse biological contexts.
+My long-term goal is to understand how cells respond to changes in their environment and to predict these responses from molecular data.
 
 <p class="contact-links"><i class="fas fa-address-card" aria-hidden="true"></i>
   <a href="{{ base_path }}/contact/">Email</a>
@@ -26,8 +26,8 @@ My long-term goal is to build virtual cells that capture the fundamental mechani
     <p>I study gene regulation and its role in ageing.</p>
   </article>
   <article class="interest-item">
-    <h3>AI for Virtual Cells</h3>
-    <p>I explore computational approaches to modelling cellular behaviour.</p>
+    <h3>Cellular Dynamics</h3>
+    <p>I study how cells move between different states in response to biological signals.</p>
   </article>
   <article class="interest-item">
     <h3>Biological Foundation Models</h3>
