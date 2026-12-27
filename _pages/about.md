@@ -8,11 +8,15 @@ redirect_from:
 ---
 
 ## <i class="fas fa-user section-icon" aria-hidden="true"></i> About
-I am a PhD student at the University of New South Wales (UNSW), conducting my doctoral research at the [Victor Chang Cardiac Research Institute](https://www.victorchang.org.au/). My research spans **computational genomics** and **AI for Science**.
+**我只是路边一条。Means I am just a piece of shit** (or Just another NPC in academia).
 
-I am particularly interested in how gene regulation shapes cellular identity and how cells change as we age.
+I’m doing my PhD at UNSW and the [Victor Chang Cardiac Research Institute](https://www.victorchang.org.au/).
 
-My long-term goal is to understand how cells respond to changes in their environment and to predict these responses from molecular data.
+My main quest is to graduate. My daily side quest is figuring out how to survive in Sydney. Have you seen the rent?
+
+My research interests include affordable housing, discounted groceries, and statistically significant results.
+
+Still looking for a girlfriend. Applications are open. No publications required.
 
 <p class="contact-links"><i class="fas fa-address-card" aria-hidden="true"></i>
   <a href="{{ base_path }}/contact/">Email</a>
