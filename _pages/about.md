@@ -16,7 +16,7 @@ My main quest is to graduate. My daily side quest is figuring out how to survive
 
 My research interests include affordable housing, discounted groceries, and statistically significant results.
 
-Still looking for a girlfriend. Applications are open. No publications required.
+My coffee preference is temperature-dependent: flat white under normal conditions, iced latte under heat stress.
 
 <p class="contact-links"><i class="fas fa-address-card" aria-hidden="true"></i>
   <a href="{{ base_path }}/contact/">Email</a>
