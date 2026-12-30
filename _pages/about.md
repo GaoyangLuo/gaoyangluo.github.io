@@ -18,9 +18,15 @@ My research interests include affordable housing, discounted groceries, and stat
 
 My coffee preference is temperature-dependent: flat white under normal conditions, iced latte under heat stress.
 
-<p class="contact-links"><i class="fas fa-address-card" aria-hidden="true"></i>
-  <a href="{{ base_path }}/contact/">Email</a>
-</p>
+## <i class="fas fa-briefcase section-icon" aria-hidden="true"></i> Open to Opportunities
+
+<div class="opportunity-note">
+  <p>I’m always happy to hear about research opportunities in computational biology, genomics, and AI for Science. Feel free to reach out!</p>
+  <p>Bonus points for a coffee allowance, preferably paid in cash so I can support my favourite local cafés. ☕</p>
+  <p class="contact-links"><i class="fas fa-envelope" aria-hidden="true"></i>
+    <a href="{{ base_path }}/contact/">Email</a>
+  </p>
+</div>
 
 ## <i class="fas fa-microscope section-icon" aria-hidden="true"></i> Research Interests
 
